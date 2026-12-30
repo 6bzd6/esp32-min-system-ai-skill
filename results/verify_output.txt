@@ -1,0 +1,22 @@
+﻿PASS  案例1-网表规模  nets=16 (期望16), pins=82 (期望82)
+PASS  案例1-各网络引脚数  16 个网络全部一致
+PASS  案例1-关键网络逐引脚  核对 26 个关键引脚通过
+PASS  案例2-82条引脚短线端点唯一  82 条短线 82 个唯一端点
+PASS  案例2-相邻引脚短线不重叠  U1/USBC1 相邻 9 个引脚全部通过
+PASS  案例3-器件与板框  components=24, outline=1
+PASS  案例3-自动布线完成  tracks=267, vias=22
+PASS  案例3-无未布线网络  unrouted=0
+PASS  案例3-DRC 无短路/无开路  0 条短路/开路类错误
+PASS  案例3-DRC 剩余提示受控  total=3, otherClearance=3（封装/间距提示，已在 README 说明）
+PASS  案例4-NE555呼吸灯板-网表规模  nets=9(期望9), pins=36(期望36), 网络引脚数全部一致
+PASS  案例4-NE555呼吸灯板-关键网络逐引脚  核对 8 个关键引脚通过
+PASS  案例4-NE555呼吸灯板-PCB 器件与板框  components=11(期望11), outline=1
+PASS  案例4-NE555呼吸灯板-自动布线完成  tracks=112, vias=4, unrouted=0
+PASS  案例4-NE555呼吸灯板-DRC 无短路/无开路  total=5, 非间距类=0（间距类提示受控 ≤10）
+PASS  案例5-ESP32光敏传感器扩展板-网表规模  nets=8(期望8), pins=43(期望43), 网络引脚数全部一致
+PASS  案例5-ESP32光敏传感器扩展板-关键网络逐引脚  核对 8 个关键引脚通过
+PASS  案例5-ESP32光敏传感器扩展板-PCB 器件与板框  components=14(期望14), outline=1
+PASS  案例5-ESP32光敏传感器扩展板-自动布线完成  tracks=131, vias=11, unrouted=0
+PASS  案例5-ESP32光敏传感器扩展板-DRC 无短路/无开路  total=9, 非间距类=0（间距类提示受控 ≤12）
+
+共 20 项，通过 20 项，失败 0 项

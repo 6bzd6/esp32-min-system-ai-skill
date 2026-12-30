@@ -1,0 +1,146 @@
+{
+ "ok": true,
+ "action": "run_drc",
+ "target": "pcb",
+ "warnings": [
+  "after move / delete / clearRouting copper must be rebuilt or DRC floods with false violations; eda_pcb add_pour / move_components / delete_primitives rebuild automatically — rebuild manually after hand-written edits before checking"
+ ],
+ "passed": false,
+ "errorCount": 5,
+ "warningCount": 0,
+ "total": 5,
+ "state": "failed",
+ "failedItems": 0,
+ "incomplete": false,
+ "violations": [
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "a42386c935e4168f",
+    "6ddf869e2adfcf67"
+   ],
+   "position": {
+    "x": 292.469,
+    "y": -229.008
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err0"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "a42386c935e4168f",
+    "822bb578c03eacdd"
+   ],
+   "position": {
+    "x": 292.469,
+    "y": -229.008
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err1"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "822bb578c03eacdd",
+    "6ddf869e2adfcf67"
+   ],
+   "position": {
+    "x": 392.46899999999994,
+    "y": -229.008
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err2"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "9775ab8ef0508d0f",
+    "65c55ba66ffbc168"
+   ],
+   "position": {
+    "x": 584.0745,
+    "y": -420.992
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err3"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "d7da7e565e24f110",
+    "65c55ba66ffbc168"
+   ],
+   "position": {
+    "x": 492.46899999999994,
+    "y": -629.0079999999999
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err4"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Clearance Error",
+   "count": 1
+  },
+  {
+   "name": "Clearance Error in the same footprint",
+   "count": 0
+  },
+  {
+   "name": "Physical Error",
+   "count": 0
+  },
+  {
+   "name": "Differential Pair Error",
+   "count": 0
+  },
+  {
+   "name": "Connection Error",
+   "count": 0
+  },
+  {
+   "name": "Netlist Error",
+   "count": 0
+  },
+  {
+   "name": "Panel Interference",
+   "count": 0
+  },
+  {
+   "name": "Creepage Error",
+   "count": 0
+  }
+ ]
+}

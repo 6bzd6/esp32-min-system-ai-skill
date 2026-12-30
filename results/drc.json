@@ -1,0 +1,108 @@
+{
+ "ok": true,
+ "action": "run_drc",
+ "target": "pcb",
+ "warnings": [
+  "after move / delete / clearRouting copper must be rebuilt or DRC floods with false violations; eda_pcb add_pour / move_components / delete_primitives rebuild automatically — rebuild manually after hand-written edits before checking"
+ ],
+ "passed": false,
+ "errorCount": 3,
+ "warningCount": 0,
+ "total": 3,
+ "state": "failed",
+ "failedItems": 0,
+ "incomplete": false,
+ "violations": [
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "cadd0b0368ef1c1d",
+    "739412b5ff75253f"
+   ],
+   "position": {
+    "x": 979.693,
+    "y": -1118.575
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err37"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "c6729b4ba3e09475",
+    "b688f5919c1f8323"
+   ],
+   "position": {
+    "x": 1350.278999835999,
+    "y": -1022.954
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err38"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "da59a6d51560315c",
+    "219fd1d0d1701dbe"
+   ],
+   "position": {
+    "x": 1633.502,
+    "y": -355.3999999999999
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err39"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Clearance Error",
+   "count": 1
+  },
+  {
+   "name": "Clearance Error in the same footprint",
+   "count": 0
+  },
+  {
+   "name": "Physical Error",
+   "count": 0
+  },
+  {
+   "name": "Differential Pair Error",
+   "count": 0
+  },
+  {
+   "name": "Connection Error",
+   "count": 0
+  },
+  {
+   "name": "Netlist Error",
+   "count": 0
+  },
+  {
+   "name": "Panel Interference",
+   "count": 0
+  },
+  {
+   "name": "Creepage Error",
+   "count": 0
+  }
+ ]
+}

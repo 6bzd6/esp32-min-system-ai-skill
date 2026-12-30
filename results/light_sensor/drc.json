@@ -1,0 +1,222 @@
+{
+ "ok": true,
+ "action": "run_drc",
+ "target": "pcb",
+ "warnings": [
+  "after move / delete / clearRouting copper must be rebuilt or DRC floods with false violations; eda_pcb add_pour / move_components / delete_primitives rebuild automatically — rebuild manually after hand-written edits before checking"
+ ],
+ "passed": false,
+ "errorCount": 9,
+ "warningCount": 0,
+ "total": 9,
+ "state": "failed",
+ "failedItems": 0,
+ "incomplete": false,
+ "violations": [
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "931c65805d9df9a2",
+    "46748b9adbb42f65"
+   ],
+   "position": {
+    "x": 380.307,
+    "y": -766.0469999999999
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err18"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "ed94709073110e7a",
+    "c5a512768f7ed880"
+   ],
+   "position": {
+    "x": 390.27899983599895,
+    "y": -655.555
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err19"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "ed94709073110e7a",
+    "35caecf280bfa35c"
+   ],
+   "position": {
+    "x": 390.27899983599895,
+    "y": -649.008
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err20"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "b74abf236f70fb69",
+    "725b793099f7e019"
+   ],
+   "position": {
+    "x": 1054.4,
+    "y": -470.992
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err21"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "b74abf236f70fb69",
+    "39ec2dd15dc2d825"
+   ],
+   "position": {
+    "x": 1054.4,
+    "y": -611.3805603278179
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err22"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "fb69516eb66500dd",
+    "39ec2dd15dc2d825"
+   ],
+   "position": {
+    "x": 1333.502,
+    "y": -467.40099999999995
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err23"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "c5a512768f7ed880",
+    "21ca4a40b2a84f01"
+   ],
+   "position": {
+    "x": 15.997999999999983,
+    "y": -655.555
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err24"
+  },
+  {
+   "type": "Other Spacing",
+   "code": "otherClearance",
+   "message": "otherClearance",
+   "primitiveIds": [
+    "c5a512768f7ed880",
+    "35caecf280bfa35c"
+   ],
+   "position": {
+    "x": 15.997999999999983,
+    "y": -655.555
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0,
+   "clearance": 0.3937,
+   "globalIndex": "err25"
+  },
+  {
+   "type": "Safe Spacing",
+   "code": "copperThickness1oz",
+   "message": "copperThickness1oz",
+   "primitiveIds": [
+    "931c65805d9df9a2e15",
+    "46748b9adbb42f65e11"
+   ],
+   "position": {
+    "x": 311.614,
+    "y": -827.8544999999999
+   },
+   "layerIds": [
+    1
+   ],
+   "minDistance": 0.2558999999999969,
+   "clearance": 0.59843,
+   "globalIndex": "err26"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Clearance Error",
+   "count": 2
+  },
+  {
+   "name": "Clearance Error in the same footprint",
+   "count": 0
+  },
+  {
+   "name": "Physical Error",
+   "count": 0
+  },
+  {
+   "name": "Differential Pair Error",
+   "count": 0
+  },
+  {
+   "name": "Connection Error",
+   "count": 0
+  },
+  {
+   "name": "Netlist Error",
+   "count": 0
+  },
+  {
+   "name": "Panel Interference",
+   "count": 0
+  },
+  {
+   "name": "Creepage Error",
+   "count": 0
+  }
+ ]
+}
